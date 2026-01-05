@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <defs>
+    <style>
+      .title { font: bold 22px sans-serif; fill: #333; }
+      .step-text { font: bold 13px sans-serif; fill: white; }
+      .step-num { font: bold 11px sans-serif; fill: white; }
+      .label { font: 11px sans-serif; fill: #666; }
+      .arrow { fill: #9E9E9E; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#9E9E9E"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="600" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="450" y="40" text-anchor="middle" class="title">Pull Request Flow</text>
+
+  <!-- Step 1: Create Branch -->
+  <rect x="50" y="80" width="160" height="70" rx="8" fill="#1976D2"/>
+  <circle cx="70" cy="100" r="12" fill="#1565C0"/>
+  <text x="70" y="105" text-anchor="middle" class="step-num">1</text>
+  <text x="130" y="110" text-anchor="middle" class="step-text">Create Feature</text>
+  <text x="130" y="128" text-anchor="middle" class="step-text">Branch</text>
+  <text x="130" y="170" text-anchor="middle" class="label">git checkout -b feature/VNA-XXX</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="210" y1="115" x2="260" y2="115" stroke="#9E9E9E" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 2: Make Changes -->
+  <rect x="270" y="80" width="160" height="70" rx="8" fill="#7B1FA2"/>
+  <circle cx="290" cy="100" r="12" fill="#6A1B9A"/>
+  <text x="290" y="105" text-anchor="middle" class="step-num">2</text>
+  <text x="350" y="110" text-anchor="middle" class="step-text">Make Changes</text>
+  <text x="350" y="128" text-anchor="middle" class="step-text">&amp; Commit</text>
+  <text x="350" y="170" text-anchor="middle" class="label">git commit -m "Add feature"</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="430" y1="115" x2="480" y2="115" stroke="#9E9E9E" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 3: Push -->
+  <rect x="490" y="80" width="160" height="70" rx="8" fill="#00796B"/>
+  <circle cx="510" cy="100" r="12" fill="#00695C"/>
+  <text x="510" y="105" text-anchor="middle" class="step-num">3</text>
+  <text x="570" y="110" text-anchor="middle" class="step-text">Push Branch</text>
+  <text x="570" y="128" text-anchor="middle" class="step-text">to GitHub</text>
+  <text x="570" y="170" text-anchor="middle" class="label">git push -u origin feature/VNA-XXX</text>
+
+  <!-- Arrow 3→4 -->
+  <line x1="650" y1="115" x2="700" y2="115" stroke="#9E9E9E" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 4: Open PR -->
+  <rect x="710" y="80" width="160" height="70" rx="8" fill="#F57C00"/>
+  <circle cx="730" cy="100" r="12" fill="#EF6C00"/>
+  <text x="730" y="105" text-anchor="middle" class="step-num">4</text>
+  <text x="790" y="110" text-anchor="middle" class="step-text">Open Pull</text>
+  <text x="790" y="128" text-anchor="middle" class="step-text">Request</text>
+  <text x="790" y="170" text-anchor="middle" class="label">GitHub UI or gh pr create</text>
+
+  <!-- Arrow 4→5 (down) -->
+  <line x1="790" y1="150" x2="790" y2="220" stroke="#9E9E9E" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 5: CI Runs -->
+  <rect x="630" y="230" width="240" height="90" rx="8" fill="#D32F2F"/>
+  <circle cx="655" cy="255" r="12" fill="#C62828"/>
+  <text x="655" y="260" text-anchor="middle" class="step-num">5</text>
+  <text x="750" y="260" text-anchor="middle" class="step-text">Automated Checks Run</text>
+
+  <!-- CI sub-items -->
+  <rect x="650" y="280" width="90" height="28" rx="4" fill="#FFCDD2"/>
+  <text x="695" y="298" text-anchor="middle" style="font: 10px sans-serif; fill: #C62828;">ci-on-push</text>
+  <rect x="750" y="280" width="60" height="28" rx="4" fill="#FFCDD2"/>
+  <text x="780" y="298" text-anchor="middle" style="font: 10px sans-serif; fill: #C62828;">tests</text>
+  <rect x="820" y="280" width="60" height="28" rx="4" fill="#FFCDD2"/>
+  <text x="850" y="298" text-anchor="middle" style="font: 10px sans-serif; fill: #C62828;">codeql</text>
+
+  <!-- Arrow 5→6 (left) -->
+  <line x1="630" y1="275" x2="540" y2="275" stroke="#9E9E9E" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 6: Code Review -->
+  <rect x="300" y="230" width="230" height="90" rx="8" fill="#388E3C"/>
+  <circle cx="325" cy="255" r="12" fill="#2E7D32"/>
+  <text x="325" y="260" text-anchor="middle" class="step-num">6</text>
+  <text x="415" y="260" text-anchor="middle" class="step-text">Code Review &amp; Approval</text>
+
+  <!-- Review sub-items -->
+  <rect x="320" y="280" width="100" height="28" rx="4" fill="#C8E6C9"/>
+  <text x="370" y="298" text-anchor="middle" style="font: 10px sans-serif; fill: #2E7D32;">Review changes</text>
+  <rect x="430" y="280" width="80" height="28" rx="4" fill="#C8E6C9"/>
+  <text x="470" y="298" text-anchor="middle" style="font: 10px sans-serif; fill: #2E7D32;">Approve PR</text>
+
+  <!-- Arrow 6→7 (left) -->
+  <line x1="300" y1="275" x2="210" y2="275" stroke="#9E9E9E" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 7: Merge -->
+  <rect x="30" y="230" width="170" height="90" rx="8" fill="#5D4037"/>
+  <circle cx="55" cy="255" r="12" fill="#4E342E"/>
+  <text x="55" y="260" text-anchor="middle" class="step-num">7</text>
+  <text x="115" y="260" text-anchor="middle" class="step-text">Merge &amp; Delete</text>
+  <text x="115" y="278" text-anchor="middle" class="step-text">Branch</text>
+
+  <rect x="50" y="290" width="130" height="22" rx="4" fill="#D7CCC8"/>
+  <text x="115" y="305" text-anchor="middle" style="font: 10px sans-serif; fill: #4E342E;">Branch auto-deleted</text>
+
+  <!-- Arrow 7→8 (down) -->
+  <line x1="115" y1="320" x2="115" y2="370" stroke="#9E9E9E" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Step 8: Post-merge -->
+  <rect x="30" y="380" width="400" height="80" rx="8" fill="#0288D1"/>
+  <text x="230" y="410" text-anchor="middle" class="step-text">Post-Merge: FullBuild.yml Runs</text>
+
+  <rect x="50" y="430" width="70" height="22" rx="4" fill="#B3E5FC"/>
+  <text x="85" y="445" text-anchor="middle" style="font: 9px sans-serif; fill: #01579B;">Build</text>
+  <rect x="130" y="430" width="70" height="22" rx="4" fill="#B3E5FC"/>
+  <text x="165" y="445" text-anchor="middle" style="font: 9px sans-serif; fill: #01579B;">Test</text>
+  <rect x="210" y="430" width="70" height="22" rx="4" fill="#B3E5FC"/>
+  <text x="245" y="445" text-anchor="middle" style="font: 9px sans-serif; fill: #01579B;">NuGet</text>
+  <rect x="290" y="430" width="70" height="22" rx="4" fill="#B3E5FC"/>
+  <text x="325" y="445" text-anchor="middle" style="font: 9px sans-serif; fill: #01579B;">Docker</text>
+  <rect x="370" y="430" width="50" height="22" rx="4" fill="#B3E5FC"/>
+  <text x="395" y="445" text-anchor="middle" style="font: 9px sans-serif; fill: #01579B;">TREX</text>
+
+  <!-- Info box -->
+  <rect x="500" y="380" width="370" height="80" rx="8" fill="#FFF8E1" stroke="#FFC107" stroke-width="2"/>
+  <text x="520" y="405" style="font: bold 12px sans-serif; fill: #F57F17;">Key Points:</text>
+  <text x="520" y="425" style="font: 11px sans-serif; fill: #333;">• PRs validate code before it reaches master</text>
+  <text x="520" y="443" style="font: 11px sans-serif; fill: #333;">• All checks must pass before merge is allowed</text>
+  <text x="520" y="461" style="font: 11px sans-serif; fill: #333;">• FullBuild only runs after merge to master</text>
+
+  <!-- Legend -->
+  <rect x="30" y="490" width="840" height="70" rx="6" fill="#FAFAFA" stroke="#E0E0E0"/>
+  <text x="50" y="515" style="font: bold 12px sans-serif; fill: #333;">Legend:</text>
+
+  <rect x="120" y="502" width="16" height="16" rx="3" fill="#1976D2"/>
+  <text x="142" y="514" style="font: 11px sans-serif; fill: #333;">Local Git</text>
+
+  <rect x="220" y="502" width="16" height="16" rx="3" fill="#F57C00"/>
+  <text x="242" y="514" style="font: 11px sans-serif; fill: #333;">GitHub UI</text>
+
+  <rect x="320" y="502" width="16" height="16" rx="3" fill="#D32F2F"/>
+  <text x="342" y="514" style="font: 11px sans-serif; fill: #333;">Automated CI</text>
+
+  <rect x="440" y="502" width="16" height="16" rx="3" fill="#388E3C"/>
+  <text x="462" y="514" style="font: 11px sans-serif; fill: #333;">Human Review</text>
+
+  <rect x="570" y="502" width="16" height="16" rx="3" fill="#5D4037"/>
+  <text x="592" y="514" style="font: 11px sans-serif; fill: #333;">Merge</text>
+
+  <rect x="660" y="502" width="16" height="16" rx="3" fill="#0288D1"/>
+  <text x="682" y="514" style="font: 11px sans-serif; fill: #333;">Release Pipeline</text>
+</svg>

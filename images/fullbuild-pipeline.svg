@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500">
+  <defs>
+    <style>
+      .title { font: bold 22px sans-serif; fill: #333; }
+      .stage-title { font: bold 14px sans-serif; fill: white; }
+      .stage-detail { font: 11px sans-serif; fill: #333; }
+      .arrow-text { font: 10px sans-serif; fill: #666; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#666"/>
+    </marker>
+    <linearGradient id="pipelineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1976D2"/>
+      <stop offset="100%" style="stop-color:#4CAF50"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="500" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="500" y="35" text-anchor="middle" class="title">FullBuild.yml Release Pipeline</text>
+
+  <!-- Trigger info -->
+  <rect x="30" y="55" width="200" height="50" rx="6" fill="#FFF3E0" stroke="#FF9800"/>
+  <text x="130" y="75" text-anchor="middle" style="font: bold 11px sans-serif; fill: #E65100;">Triggers:</text>
+  <text x="130" y="92" text-anchor="middle" style="font: 10px sans-serif; fill: #333;">PR merge to master | Manual</text>
+
+  <!-- Pipeline bar -->
+  <rect x="30" y="120" width="940" height="8" rx="4" fill="url(#pipelineGrad)" opacity="0.3"/>
+
+  <!-- Stage 1: Version -->
+  <g transform="translate(30, 140)">
+    <rect width="130" height="80" rx="8" fill="#5E35B1"/>
+    <text x="65" y="30" text-anchor="middle" class="stage-title">Version</text>
+    <rect x="10" y="45" width="110" height="25" rx="4" fill="#EDE7F6"/>
+    <text x="65" y="62" text-anchor="middle" class="stage-detail">Auto-increment</text>
+    <text x="65" y="100" text-anchor="middle" style="font: 10px sans-serif; fill: #666;">from git tags</text>
+  </g>
+
+  <!-- Arrow -->
+  <line x1="170" y1="180" x2="195" y2="180" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2: Build -->
+  <g transform="translate(205, 140)">
+    <rect width="130" height="80" rx="8" fill="#1976D2"/>
+    <text x="65" y="30" text-anchor="middle" class="stage-title">Build</text>
+    <rect x="10" y="45" width="110" height="25" rx="4" fill="#BBDEFB"/>
+    <text x="65" y="62" text-anchor="middle" class="stage-detail">Code Signing</text>
+    <text x="65" y="100" text-anchor="middle" style="font: 10px sans-serif; fill: #666;">dotnet build</text>
+  </g>
+
+  <!-- Arrow -->
+  <line x1="345" y1="180" x2="370" y2="180" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3: Test -->
+  <g transform="translate(380, 140)">
+    <rect width="130" height="80" rx="8" fill="#00796B"/>
+    <text x="65" y="30" text-anchor="middle" class="stage-title">Test</text>
+    <rect x="10" y="45" width="110" height="25" rx="4" fill="#B2DFDB"/>
+    <text x="65" y="62" text-anchor="middle" class="stage-detail">Unit Tests</text>
+    <text x="65" y="100" text-anchor="middle" style="font: 10px sans-serif; fill: #666;">+ coverage</text>
+  </g>
+
+  <!-- Arrow -->
+  <line x1="520" y1="180" x2="545" y2="180" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4: Package -->
+  <g transform="translate(555, 140)">
+    <rect width="130" height="80" rx="8" fill="#F57C00"/>
+    <text x="65" y="30" text-anchor="middle" class="stage-title">Package</text>
+    <rect x="10" y="45" width="110" height="25" rx="4" fill="#FFE0B2"/>
+    <text x="65" y="62" text-anchor="middle" class="stage-detail">NuGet Pack</text>
+    <text x="65" y="100" text-anchor="middle" style="font: 10px sans-serif; fill: #666;">dotnet pack</text>
+  </g>
+
+  <!-- Arrow -->
+  <line x1="695" y1="180" x2="720" y2="180" stroke="#666" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 5: Docker -->
+  <g transform="translate(730, 140)">
+    <rect width="130" height="80" rx="8" fill="#0288D1"/>
+    <text x="65" y="30" text-anchor="middle" class="stage-title">Docker</text>
+    <rect x="10" y="45" width="110" height="25" rx="4" fill="#B3E5FC"/>
+    <text x="65" y="62" text-anchor="middle" class="stage-detail">Build Image</text>
+    <text x="65" y="100" text-anchor="middle" style="font: 10px sans-serif; fill: #666;">docker build</text>
+  </g>
+
+  <!-- Publish Section Header -->
+  <text x="500" y="280" text-anchor="middle" style="font: bold 16px sans-serif; fill: #333;">Publish Artifacts</text>
+  <line x1="100" y1="290" x2="900" y2="290" stroke="#E0E0E0" stroke-width="2"/>
+
+  <!-- Artifact 1: GitHub NuGet -->
+  <g transform="translate(80, 310)">
+    <rect width="200" height="100" rx="8" fill="#F3E5F5" stroke="#7B1FA2" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="30" rx="8" fill="#7B1FA2"/>
+    <text x="100" y="20" text-anchor="middle" style="font: bold 12px sans-serif; fill: white;">GitHub Packages</text>
+    <text x="100" y="55" text-anchor="middle" class="stage-detail">NuGet packages</text>
+    <text x="100" y="75" text-anchor="middle" style="font: 9px monospace; fill: #666;">nuget.pkg.github.com</text>
+    <text x="100" y="92" text-anchor="middle" style="font: 9px monospace; fill: #666;">/HylandSoftware</text>
+  </g>
+
+  <!-- Artifact 2: GHCR -->
+  <g transform="translate(320, 310)">
+    <rect width="200" height="100" rx="8" fill="#E3F2FD" stroke="#1976D2" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="30" rx="8" fill="#1976D2"/>
+    <text x="100" y="20" text-anchor="middle" style="font: bold 12px sans-serif; fill: white;">GitHub Container Registry</text>
+    <text x="100" y="55" text-anchor="middle" class="stage-detail">Docker images</text>
+    <text x="100" y="75" text-anchor="middle" style="font: 9px monospace; fill: #666;">ghcr.io/hylandsoftware</text>
+    <text x="100" y="92" text-anchor="middle" style="font: 9px monospace; fill: #666;">/acuo-portal-dev</text>
+  </g>
+
+  <!-- Artifact 3: TREX -->
+  <g transform="translate(560, 310)">
+    <rect width="200" height="100" rx="8" fill="#E8F5E9" stroke="#388E3C" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="30" rx="8" fill="#388E3C"/>
+    <text x="100" y="20" text-anchor="middle" style="font: bold 12px sans-serif; fill: white;">TREX File Share</text>
+    <text x="100" y="55" text-anchor="middle" class="stage-detail">Binaries, ZIPs, Coverage</text>
+    <text x="100" y="75" text-anchor="middle" style="font: 8px monospace; fill: #666;">\\onbase.net\shares\</text>
+    <text x="100" y="90" text-anchor="middle" style="font: 8px monospace; fill: #666;">Olathe\VNATrex\ACUO</text>
+  </g>
+
+  <!-- Artifact 4: GitHub Release -->
+  <g transform="translate(800, 310)">
+    <rect width="160" height="100" rx="8" fill="#FFF8E1" stroke="#FFC107" stroke-width="2"/>
+    <rect x="0" y="0" width="160" height="30" rx="8" fill="#FFC107"/>
+    <text x="80" y="20" text-anchor="middle" style="font: bold 12px sans-serif; fill: #333;">GitHub Release</text>
+    <text x="80" y="55" text-anchor="middle" class="stage-detail">Tagged release</text>
+    <text x="80" y="75" text-anchor="middle" style="font: 9px sans-serif; fill: #666;">v{Major}.{Minor}.{Rev}</text>
+    <text x="80" y="92" text-anchor="middle" style="font: 9px sans-serif; fill: #666;">+ Release notes</text>
+  </g>
+
+  <!-- Arrows from pipeline to artifacts -->
+  <path d="M 620 220 L 180 300" stroke="#7B1FA2" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+  <path d="M 620 220 L 420 300" stroke="#1976D2" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+  <path d="M 730 220 L 660 300" stroke="#388E3C" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+  <path d="M 795 220 L 880 300" stroke="#FFC107" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+
+  <!-- Runner info -->
+  <rect x="770" y="55" width="200" height="50" rx="6" fill="#FFEBEE" stroke="#D32F2F"/>
+  <text x="870" y="75" text-anchor="middle" style="font: bold 11px sans-serif; fill: #C62828;">Runs on:</text>
+  <text x="870" y="92" text-anchor="middle" style="font: 10px sans-serif; fill: #333;">Self-hosted Windows runner</text>
+</svg>

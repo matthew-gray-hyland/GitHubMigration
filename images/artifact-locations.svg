@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" width="1000" height="550">
+  <defs>
+    <style>
+      .title { font: bold 22px sans-serif; fill: #333; }
+      .section-title { font: bold 14px sans-serif; fill: white; }
+      .item { font: 11px sans-serif; fill: #333; }
+      .url { font: 10px monospace; fill: #666; }
+      .source-label { font: bold 12px sans-serif; fill: #333; }
+    </style>
+    <marker id="arrow2" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#666"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="550" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="500" y="35" text-anchor="middle" class="title">Artifact Locations</text>
+
+  <!-- Build Source (center-left) -->
+  <g transform="translate(50, 180)">
+    <rect width="180" height="140" rx="10" fill="#424242"/>
+    <rect x="0" y="0" width="180" height="35" rx="10" fill="#212121"/>
+    <text x="90" y="24" text-anchor="middle" style="font: bold 14px sans-serif; fill: white;">Build Output</text>
+
+    <rect x="15" y="50" width="150" height="25" rx="4" fill="#757575"/>
+    <text x="90" y="67" text-anchor="middle" style="font: 11px sans-serif; fill: white;">Binaries (.dll, .exe)</text>
+
+    <rect x="15" y="80" width="150" height="25" rx="4" fill="#757575"/>
+    <text x="90" y="97" text-anchor="middle" style="font: 11px sans-serif; fill: white;">NuGet Packages</text>
+
+    <rect x="15" y="110" width="150" height="25" rx="4" fill="#757575"/>
+    <text x="90" y="127" text-anchor="middle" style="font: 11px sans-serif; fill: white;">Docker Images</text>
+  </g>
+
+  <!-- Arrow to TREX -->
+  <line x1="230" y1="220" x2="340" y2="100" stroke="#388E3C" stroke-width="3" marker-end="url(#arrow2)"/>
+  <text x="260" y="145" style="font: 10px sans-serif; fill: #388E3C;">Binaries</text>
+
+  <!-- Arrow to GHCR -->
+  <line x1="230" y1="270" x2="340" y2="270" stroke="#1976D2" stroke-width="3" marker-end="url(#arrow2)"/>
+  <text x="270" y="260" style="font: 10px sans-serif; fill: #1976D2;">Docker</text>
+
+  <!-- Arrow to NuGet -->
+  <line x1="230" y1="320" x2="340" y2="440" stroke="#7B1FA2" stroke-width="3" marker-end="url(#arrow2)"/>
+  <text x="250" y="400" style="font: 10px sans-serif; fill: #7B1FA2;">NuGet</text>
+
+  <!-- TREX File Share -->
+  <g transform="translate(350, 60)">
+    <rect width="280" height="160" rx="10" fill="#E8F5E9" stroke="#388E3C" stroke-width="2"/>
+    <rect x="0" y="0" width="280" height="40" rx="10" fill="#388E3C"/>
+    <text x="140" y="26" text-anchor="middle" style="font: bold 14px sans-serif; fill: white;">TREX File Share</text>
+
+    <text x="20" y="65" style="font: bold 11px sans-serif; fill: #2E7D32;">Location:</text>
+    <text x="20" y="82" class="url">\\onbase.net\shares\Olathe\</text>
+    <text x="20" y="96" class="url">VNATrex\ACUO\AcuoBuilds\</text>
+
+    <text x="20" y="120" style="font: bold 11px sans-serif; fill: #2E7D32;">Contains:</text>
+    <text x="20" y="137" class="item">• Release binaries and ZIPs</text>
+    <text x="20" y="152" class="item">• Test results and coverage reports</text>
+
+    <text x="20" y="175" style="font: 9px sans-serif; fill: #666;">Structure: {Major.Minor}/{Project}/{Version}/</text>
+  </g>
+
+  <!-- GitHub Container Registry -->
+  <g transform="translate(350, 230)">
+    <rect width="280" height="150" rx="10" fill="#E3F2FD" stroke="#1976D2" stroke-width="2"/>
+    <rect x="0" y="0" width="280" height="40" rx="10" fill="#1976D2"/>
+    <text x="140" y="26" text-anchor="middle" style="font: bold 14px sans-serif; fill: white;">GitHub Container Registry</text>
+
+    <text x="20" y="65" style="font: bold 11px sans-serif; fill: #1565C0;">Location:</text>
+    <text x="20" y="82" class="url">ghcr.io/hylandsoftware/</text>
+    <text x="20" y="96" class="url">acuo-portal-dev/{image}</text>
+
+    <text x="20" y="120" style="font: bold 11px sans-serif; fill: #1565C0;">Images:</text>
+    <text x="20" y="137" class="item">• VnaMed, VnaAudit, VnaSystem, etc.</text>
+
+    <text x="20" y="160" style="font: 9px sans-serif; fill: #666;">Tags: latest, v{version}, {commit-sha}</text>
+  </g>
+
+  <!-- GitHub NuGet Packages -->
+  <g transform="translate(350, 390)">
+    <rect width="280" height="140" rx="10" fill="#F3E5F5" stroke="#7B1FA2" stroke-width="2"/>
+    <rect x="0" y="0" width="280" height="40" rx="10" fill="#7B1FA2"/>
+    <text x="140" y="26" text-anchor="middle" style="font: bold 14px sans-serif; fill: white;">GitHub NuGet Packages</text>
+
+    <text x="20" y="65" style="font: bold 11px sans-serif; fill: #6A1B9A;">Location:</text>
+    <text x="20" y="82" class="url">nuget.pkg.github.com/</text>
+    <text x="20" y="96" class="url">HylandSoftware/index.json</text>
+
+    <text x="20" y="120" style="font: bold 11px sans-serif; fill: #6A1B9A;">Packages:</text>
+    <text x="20" y="137" class="item">• VnaStore.DataAccess, VnaAudit.Client, etc.</text>
+  </g>
+
+  <!-- Usage info box -->
+  <g transform="translate(680, 60)">
+    <rect width="290" height="200" rx="10" fill="#FFF8E1" stroke="#FFC107" stroke-width="2"/>
+    <rect x="0" y="0" width="290" height="40" rx="10" fill="#FFC107"/>
+    <text x="145" y="26" text-anchor="middle" style="font: bold 14px sans-serif; fill: #333;">How to Access</text>
+
+    <text x="15" y="60" style="font: bold 11px sans-serif; fill: #F57F17;">TREX:</text>
+    <text x="15" y="77" style="font: 10px sans-serif; fill: #333;">Map network drive or use UNC path</text>
+
+    <text x="15" y="100" style="font: bold 11px sans-serif; fill: #F57F17;">GHCR:</text>
+    <text x="15" y="117" style="font: 10px monospace; fill: #333;">docker pull ghcr.io/...</text>
+
+    <text x="15" y="145" style="font: bold 11px sans-serif; fill: #F57F17;">NuGet:</text>
+    <text x="15" y="162" style="font: 10px sans-serif; fill: #333;">Add to nuget.config:</text>
+    <rect x="15" y="170" width="260" height="22" rx="3" fill="#FFF9C4"/>
+    <text x="145" y="185" text-anchor="middle" style="font: 8px monospace; fill: #333;">nuget.pkg.github.com/HylandSoftware</text>
+  </g>
+
+  <!-- When to use each -->
+  <g transform="translate(680, 280)">
+    <rect width="290" height="250" rx="10" fill="#ECEFF1" stroke="#607D8B" stroke-width="2"/>
+    <rect x="0" y="0" width="290" height="40" rx="10" fill="#607D8B"/>
+    <text x="145" y="26" text-anchor="middle" style="font: bold 14px sans-serif; fill: white;">When to Use Each</text>
+
+    <rect x="15" y="55" width="12" height="12" rx="2" fill="#388E3C"/>
+    <text x="35" y="65" style="font: bold 10px sans-serif; fill: #333;">TREX</text>
+    <text x="35" y="80" style="font: 10px sans-serif; fill: #666;">Install on-prem Windows servers</text>
+    <text x="35" y="93" style="font: 10px sans-serif; fill: #666;">Manual deployments</text>
+
+    <rect x="15" y="115" width="12" height="12" rx="2" fill="#1976D2"/>
+    <text x="35" y="125" style="font: bold 10px sans-serif; fill: #333;">GHCR</text>
+    <text x="35" y="140" style="font: 10px sans-serif; fill: #666;">Kubernetes deployments</text>
+    <text x="35" y="153" style="font: 10px sans-serif; fill: #666;">Container-based environments</text>
+
+    <rect x="15" y="175" width="12" height="12" rx="2" fill="#7B1FA2"/>
+    <text x="35" y="185" style="font: bold 10px sans-serif; fill: #333;">GitHub Packages</text>
+    <text x="35" y="200" style="font: 10px sans-serif; fill: #666;">Reference in other .NET projects</text>
+    <text x="35" y="213" style="font: 10px sans-serif; fill: #666;">Shared libraries (Acuo.Core, etc.)</text>
+  </g>
+</svg>

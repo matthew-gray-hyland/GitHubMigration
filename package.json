@@ -1,0 +1,26 @@
+{
+  "name": "githubmigration",
+  "version": "1.0.0",
+  "description": "Slides and resources explaining how GitHub works for our projects.",
+  "main": "index.js",
+  "scripts": {
+    "preview": "marp slides.md --preview",
+    "build": "marp slides.md -o slides.html",
+    "pdf": "marp slides.md -o slides.pdf"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matthew-gray-hyland/GitHubMigration.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/matthew-gray-hyland/GitHubMigration/issues"
+  },
+  "homepage": "https://github.com/matthew-gray-hyland/GitHubMigration#readme",
+  "dependencies": {
+    "@marp-team/marp-cli": "^4.2.3"
+  }
+}

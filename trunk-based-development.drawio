@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2025-01-05T00:00:00.000Z" agent="Claude" version="21.0.0" type="device">
+  <diagram name="Trunk-Based Development" id="trunk-based-dev">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="Trunk-Based Development" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="400" y="30" width="300" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Master branch line -->
+        <mxCell id="master-line" value="" style="endArrow=classic;html=1;strokeWidth=4;strokeColor=#2E7D32;endSize=12;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="80" y="200" as="sourcePoint" />
+            <mxPoint x="1020" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Master label -->
+        <mxCell id="master-label" value="master" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="80" y="160" width="80" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Commits on master -->
+        <mxCell id="c1" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2E7D32;strokeColor=#1B5E20;" vertex="1" parent="1">
+          <mxGeometry x="140" y="188" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2E7D32;strokeColor=#1B5E20;" vertex="1" parent="1">
+          <mxGeometry x="280" y="188" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2E7D32;strokeColor=#1B5E20;" vertex="1" parent="1">
+          <mxGeometry x="420" y="188" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2E7D32;strokeColor=#1B5E20;" vertex="1" parent="1">
+          <mxGeometry x="560" y="188" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2E7D32;strokeColor=#1B5E20;" vertex="1" parent="1">
+          <mxGeometry x="700" y="188" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2E7D32;strokeColor=#1B5E20;" vertex="1" parent="1">
+          <mxGeometry x="840" y="188" width="24" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Feature branch 1 -->
+        <mxCell id="fb1-line" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#1976D2;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="152" y="200" as="sourcePoint" />
+            <mxPoint x="292" y="200" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="280" />
+              <mxPoint x="260" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fb1-commit" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#1976D2;strokeColor=#0D47A1;" vertex="1" parent="1">
+          <mxGeometry x="208" y="268" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fb1-label" value="feature/VNA-101" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#1976D2;" vertex="1" parent="1">
+          <mxGeometry x="170" y="295" width="100" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Feature branch 2 -->
+        <mxCell id="fb2-line" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#7B1FA2;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="292" y="200" as="sourcePoint" />
+            <mxPoint x="432" y="200" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="320" y="340" />
+              <mxPoint x="400" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fb2-commit1" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#7B1FA2;strokeColor=#4A148C;" vertex="1" parent="1">
+          <mxGeometry x="328" y="328" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fb2-commit2" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#7B1FA2;strokeColor=#4A148C;" vertex="1" parent="1">
+          <mxGeometry x="378" y="328" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fb2-label" value="feature/VNA-102" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#7B1FA2;" vertex="1" parent="1">
+          <mxGeometry x="310" y="355" width="100" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Bugfix branch -->
+        <mxCell id="bf1-line" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#D32F2F;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="432" y="200" as="sourcePoint" />
+            <mxPoint x="572" y="200" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="470" y="280" />
+              <mxPoint x="540" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bf1-commit" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#D32F2F;strokeColor=#B71C1C;" vertex="1" parent="1">
+          <mxGeometry x="493" y="268" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="bf1-label" value="bugfix/VNA-456" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#D32F2F;" vertex="1" parent="1">
+          <mxGeometry x="455" y="295" width="100" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Feature branch 3 -->
+        <mxCell id="fb3-line" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#F57C00;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="572" y="200" as="sourcePoint" />
+            <mxPoint x="712" y="200" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="600" y="340" />
+              <mxPoint x="680" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fb3-commit" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#F57C00;strokeColor=#E65100;" vertex="1" parent="1">
+          <mxGeometry x="628" y="328" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fb3-label" value="feature/VNA-103" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#F57C00;" vertex="1" parent="1">
+          <mxGeometry x="590" y="355" width="100" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Feature branch 4 -->
+        <mxCell id="fb4-line" value="" style="endArrow=none;html=1;strokeWidth=2;strokeColor=#00796B;curved=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="712" y="200" as="sourcePoint" />
+            <mxPoint x="852" y="200" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="740" y="280" />
+              <mxPoint x="820" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fb4-commit" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#00796B;strokeColor=#004D40;" vertex="1" parent="1">
+          <mxGeometry x="768" y="268" width="24" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="fb4-label" value="feature/VNA-104" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#00796B;" vertex="1" parent="1">
+          <mxGeometry x="730" y="295" width="100" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- PR labels -->
+        <mxCell id="pr1" value="PR #1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;fontColor=#1976D2;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="255" y="220" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="pr2" value="PR #2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;fontColor=#7B1FA2;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="395" y="220" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="pr3" value="PR #3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#D32F2F;fontColor=#D32F2F;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="535" y="220" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="pr4" value="PR #4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#F57C00;fontColor=#F57C00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="675" y="220" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="pr5" value="PR #5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2F1;strokeColor=#00796B;fontColor=#00796B;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="815" y="220" width="50" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Key principles box -->
+        <mxCell id="principles-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#9E9E9E;" vertex="1" parent="1">
+          <mxGeometry x="80" y="420" width="940" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="principles-title" value="Key Principles" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="430" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="&#8226; Short-lived branches (hours to days)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="100" y="460" width="250" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="&#8226; Frequent merges to master" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="100" y="480" width="250" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="&#8226; All merges via Pull Request" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="100" y="500" width="250" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="&#8226; Branch naming: feature/VNA-XXX-description" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="460" width="280" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="&#8226; Delete branches after merge" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="480" width="250" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" value="&#8226; Master always deployable" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="500" width="250" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" value="&#8226; CI validates all PRs before merge" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="460" width="250" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" value="&#8226; Tests run again after merge" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="480" width="250" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#E0E0E0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="560" width="300" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" value="Legend" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="90" y="565" width="60" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-master" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2E7D32;strokeColor=#1B5E20;" vertex="1" parent="1">
+          <mxGeometry x="100" y="590" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-master-text" value="Master commit" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="120" y="588" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-feature" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#1976D2;strokeColor=#0D47A1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="590" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-feature-text" value="Feature branch" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="588" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-bugfix" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#D32F2F;strokeColor=#B71C1C;" vertex="1" parent="1">
+          <mxGeometry x="100" y="612" width="16" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-bugfix-text" value="Bugfix branch" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="120" y="610" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-pr" value="PR" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;fontColor=#1976D2;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="220" y="610" width="30" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-pr-text" value="Pull Request" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="255" y="608" width="80" height="20" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
